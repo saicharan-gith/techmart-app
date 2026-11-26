@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "appId": "a6d213a9-58d5-4b93-88be-5fcbd2914202",
+  "appDisplayName": "Tech Mart App",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "a7929ab4-c18a-edbc-a5c5-164f6284b5db",
+  "description": " ",
+  "buildPath": "./client/dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
